@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Formulir Pendaftaran Mahasiswa Baru</title>
+</head>
+
+<body style="background-color:#f0f8ff; margin:20px; font-family:Arial;">
+
+    <!-- Logo Kampus -->
+    <center>
+        <img src="logo stitek.jpg"
+             alt="Logo Kampus"
+             width="200">
+    </center>
+
+    <!-- Judul -->
+    <h1 align="center">Formulir Pendaftaran Mahasiswa Baru
+        
+    </h1>
+
+    <form action="#" method="post">
+
+        <!-- Data Pribadi -->
+        <fieldset>
+            <legend><b>Data Pribadi</b></legend>
+
+            <label for="nama">Nama Lengkap :</label><br>
+            <input type="text"
+                   id="nama"
+                   name="nama"
+                   placeholder="Masukkan nama lengkap"
+                   required>
+            <br><br>
+
+            <label for="email">Email :</label><br>
+            <input type="email"
+                   id="email"
+                   name="email"
+                   placeholder="contoh@gmail.com"
+                   required>
+            <br><br>
+
+            <label>Jenis Kelamin :</label><br>
+
+            <input type="radio"
+                   id="pria"
+                   name="jenis_kelamin"
+                   value="Pria"
+                   required>
+            <label for="pria">Pria</label>
+
+            <input type="radio"
+                   id="wanita"
+                   name="jenis_kelamin"
+                   value="Wanita">
+            <label for="wanita">Wanita</label>
+        </fieldset>
+
+        <br>
+
+        <!-- Hobi -->
+        <fieldset>
+            <legend><b>Hobi</b></legend>
+
+            <input type="checkbox"
+                   id="membaca"
+                   name="hobi"
+                   value="Membaca">
+            <label for="membaca">Membaca</label>
+            <br>
+
+            <input type="checkbox"
+                   id="olahraga"
+                   name="hobi"
+                   value="Olahraga">
+            <label for="olahraga">Olahraga</label>
+            <br>
+
+            <input type="checkbox"
+                   id="musik"
+                   name="hobi"
+                   value="Musik">
+            <label for="musik">Musik</label>
+        </fieldset>
+
+        <br>
+
+        <!-- Jurusan -->
+        <fieldset>
+            <legend><b>Pilihan Jurusan</b></legend>
+
+            <label for="jurusan">Jurusan :</label><br>
+
+            <select id="jurusan" name="jurusan">
+                <option value="Sistem Informasi">Sistem Informasi</option>
+                <option value="Teknik Informatika">Teknik Informatika</option>
+                <option value="Teknik Industri">Teknik Industri</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <!-- Alamat -->
+        <fieldset>
+            <legend><b>Alamat Lengkap</b></legend>
+
+            <textarea id="alamat"
+                      name="alamat"
+                      rows="4"
+                      cols="40"
+                      placeholder="Masukkan alamat lengkap">
+            </textarea>
+        </fieldset>
+
+        <br>
+
+        <!-- Tombol Submit -->
+        <button type="submit">
+            Daftar Sekarang
+        </button>
+
+    </form>
+
+    <hr>
+
+    <!-- Link Kampus -->
+    <p>
+        Informasi kampus:
+        <a href="https://stitek.ac.id/" target="_blank">
+            Website STITEK
+        </a>
+    </p>
+
+</body>
+</html>
